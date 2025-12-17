@@ -1,0 +1,17 @@
+name: approval-workflow-poc
+metadata:
+  template: approval-workflow-poc@0.1.0
+services:
+  api:
+    project: .
+    language: js
+    host: function
+    dist: .
+  bot:
+    project: ./bot
+    language: js
+    host: appservice
+
+infra:
+  provider: bicep
+  path: infra

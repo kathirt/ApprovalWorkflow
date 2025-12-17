@@ -1,0 +1,17 @@
+{
+  "name": "approval-workflow-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Teams bot for video access approval requests",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "botbuilder": "^4.22.0",
+    "restify": "^11.1.0"
+  }
+}

@@ -1,0 +1,12 @@
+# Do NOT exclude node_modules - we need it for Azure Functions
+local.settings.json
+.data/
+.azure/
+*.log
+test/
+bot/
+infra/
+.gitignore
+azure.yaml
+README.md
+scripts/

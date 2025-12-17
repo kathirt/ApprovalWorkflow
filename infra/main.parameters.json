@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "namePrefix": { "value": "awpoc" },
+    "adminEmail": { "value": "admin@contoso.com" },
+    "approvalSigningKey": { "value": "dev-only-change-me" },
+    "sasTtlMinutes": { "value": 30 },
+    "emailMode": { "value": "console" },
+    "sendgridApiKey": { "value": "" },
+    "sendgridFrom": { "value": "" }
+  }
+}

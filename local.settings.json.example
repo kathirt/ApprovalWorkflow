@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+
+    "ADMIN_EMAIL": "admin@contoso.com",
+    "PUBLIC_BASE_URL": "http://localhost:7071",
+
+    "APPROVAL_SIGNING_KEY": "dev-only-change-me",
+
+    "BLOB_CONNECTION_STRING": "UseDevelopmentStorage=true",
+    "SAS_TTL_MINUTES": "30",
+
+    "EMAIL_MODE": "console"
+  }
+}
