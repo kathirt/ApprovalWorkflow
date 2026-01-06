@@ -1,4 +1,7 @@
-# Do NOT exclude node_modules - we need it for Azure Functions
+# Azure Functions Python ignore file
+.venv/
+__pycache__/
+*.pyc
 local.settings.json
 .data/
 .azure/

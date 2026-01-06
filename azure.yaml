@@ -4,9 +4,8 @@ metadata:
 services:
   api:
     project: .
-    language: js
+    language: python
     host: function
-    dist: .
   bot:
     project: ./bot
     language: js

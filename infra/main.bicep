@@ -99,7 +99,7 @@ resource func 'Microsoft.Web/sites@2022-09-01' = {
     httpsOnly: true
     reserved: true
     siteConfig: {
-      linuxFxVersion: 'Node|20'
+      linuxFxVersion: 'Python|3.11'
       ftpsState: 'Disabled'
       minTlsVersion: '1.2'
       appSettings: [
@@ -109,7 +109,7 @@ resource func 'Microsoft.Web/sites@2022-09-01' = {
         }
         {
           name: 'FUNCTIONS_WORKER_RUNTIME'
-          value: 'node'
+          value: 'python'
         }
         {
           name: 'AzureWebJobsStorage__accountName'
